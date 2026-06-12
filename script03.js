@@ -1,15 +1,27 @@
-// 3. Calculadora de Retângulo
+// 26. Transferência Bancária
 
-class Retangulo {
+class ContaBancaria {
 
-    constructor(largura, altura) {
+    constructor(titular, saldo) {
 
-        this.largura = largura;
+        this.titular = titular;
 
-        this.altura = altura;
+        this.saldo = saldo;
 
     }
 
-    calcularArea() { return this.largura * this.altura; }
+    transferir(valor, contaDestino) {
+
+        if (this.saldo >= valor) {
+
+            this.saldo -= valor;
+
+            contaDestino.saldo += valor;
+
+            console.log(`Transferência de R$${valor} concluída.`);
+
+        }
+
+    }
 
 }

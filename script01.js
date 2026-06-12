@@ -1,15 +1,15 @@
-// 1. Classe Livro
+// 21. Carrinho de Compras
 
-class Livro {
+class Carrinho {
 
-    constructor(titulo, autor) {
+    constructor() { this.produtos = []; }
 
-        this.titulo = titulo;
+    adicionar(produto) { this.produtos.push(produto); }
 
-        this.autor = autor;
+    calcularTotal() {
+
+        return this.produtos.reduce((total, p) => total + p.preco, 0);
 
     }
 
 }
-
-const livro1 = new Livro("Dom Casmurro", "Machado de Assis");

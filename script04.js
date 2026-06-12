@@ -1,15 +1,27 @@
-// 4 e 20. Carro e CarroEletrico
+// 28. Sistema de Estacionamento
 
-class Carro {
+class Estacionamento {
 
-    constructor(marca) {
+    constructor(vagasTotais) {
 
-        this.marca = marca;
+        this.vagasTotais = vagasTotais;
 
-        this.velocidade = 0;
+        this.carros = [];
 
     }
 
-    acelerar() { this.velocidade += 10; }
+    estacionar(carro) {
+
+        if (this.carros.length < this.vagasTotais) {
+
+            this.carros.push(carro);
+
+            return true;
+
+        }
+
+        return false;
+
+    }
 
 }

@@ -1,9 +1,23 @@
-// 2. Método de Saudação
+// 23. Sistema de RPG (Interação entre objetos)
 
-class Pessoa {
+class Personagem {
 
-    constructor(nome) { this.nome = nome; }
+    constructor(nome, vida, ataque) {
 
-    falar() { console.log(`Olá, meu nome é ${this.nome}`); }
+        this.nome = nome;
+
+        this.vida = vida;
+
+        this.ataque = ataque;
+
+    }
+
+    atacar(inimigo) {
+
+        console.log(`${this.nome} ataca ${inimigo.nome}!`);
+
+        inimigo.vida -= this.ataque;
+
+    }
 
 }
